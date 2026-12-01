@@ -1,5 +1,3 @@
-![Logo of the Advent of Code, an ASCII christmas tree](../logo.png)
-
 # Introduction
 
 This is my solution for the [Advent Of Code 2026](https://adventofcode.com/2026/about).
