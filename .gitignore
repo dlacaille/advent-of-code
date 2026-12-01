@@ -1,6 +1,12 @@
+input
+.scala-build/
+.bsp/
+.metals/
+.bloop/
+.vscode/
 *.class
-*.tasty
 *.log
+*.semanticdb
 
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
