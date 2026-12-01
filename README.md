@@ -1,4 +1,4 @@
-![Logo of the Advent of Code, an ASCII christmas tree](https://aplwiki.com/images/0/0d/Advent_Of_Code_Logo.png)
+![Logo of the Advent of Code, an ASCII christmas tree](logo.png)
 
 # Advent of Code
 
