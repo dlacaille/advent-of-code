@@ -1,4 +1,4 @@
-package solution
+package day01
 
 import utils.readInput
 

@@ -14,7 +14,7 @@ It features strong type inference, immutable collections, pattern matching, case
 
 Each solution is contained within a folder for the date, such as `day01/`, `day02/`, etc.
 
-For simplicity's sake, the solution is named `Solution.scala` and only contains functions, so that it can be tested easily. This way I can quickly copy a day's folder to the next one to get started.
+For simplicity's sake, the solution is named `Solution.scala` and only contains functions, so that it can be tested easily. This way I can quickly copy a day's folder to the next one to get started. Each day has its own package (`day01`, `day02`, etc.), so rename it after copying.
 
 - `project.scala` holds the [Scala CLI](https://scala-cli.virtuslab.org/) directives (Scala version, dependencies, shared files).
 - `test/SolutionSuite.scala` contains the [MUnit](https://scalameta.org/munit/) unit tests of all solution functions. The "processes input file" tests print the result of the puzzles without having to assert it.
