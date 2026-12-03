@@ -1,6 +1,6 @@
 package day02
 
-import utils.readInput
+import utils.readInputLines
 import day02.Color.*
 
 val sample = List(
@@ -37,7 +37,7 @@ class SolutionSuite extends munit.FunSuite:
     assertEquals(puzzle1(parseLine("vvvvvv")), 35)
 
   test("puzzle1 processes input file"):
-    println(s"puzzle1: ${puzzle1(parseLine(readInput()(0)))}")
+    println(s"puzzle1: ${puzzle1(parseLine(readInputLines()(0)))}")
 
   test("puzzle2 computes correct result for sample input"):
     assertEquals(puzzle2(parseLine("vrvbvg")), 33)
@@ -45,4 +45,4 @@ class SolutionSuite extends munit.FunSuite:
     assertEquals(puzzle2(parseLine("roygbvroygbvroygbv")), 103)
 
   test("puzzle2 processes input file"):
-    println(s"puzzle2: ${puzzle2(parseLine(readInput()(0)))}")
+    println(s"puzzle2: ${puzzle2(parseLine(readInputLines()(0)))}")
