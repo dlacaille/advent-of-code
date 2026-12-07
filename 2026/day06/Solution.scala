@@ -84,15 +84,17 @@ def puzzle2(input: List[String]): String =
 
       (sx * u, sy * v)
 
+  val targets = Map(1 -> (47, 30), 2 -> (29, 59), 3 -> (56, 35))
+  val (ax, ay) = targets(1)
   val results = orientations.flatMap { orient =>
     val (x1, y1) = orient(local(1))
-    val (dx, dy) = (47 - x1, 30 - y1)
+    val (dx, dy) = (ax - x1, ay - y1)
 
     def place(id: Int): (Int, Int) =
       val (x, y) = orient(local(id))
       (x + dx, y + dy)
 
-    Option.when(place(2) == (29, 59) && place(3) == (56, 35))(place(2026))
+    Option.when(targets.forall((id, pos) => place(id) == pos))(place(2026))
   }
 
   val (x, y) = results.head
