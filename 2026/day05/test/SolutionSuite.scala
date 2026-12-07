@@ -4,8 +4,6 @@ import utils.readInputLines
 import scala.concurrent.duration._
 
 class SolutionSuite extends munit.FunSuite:
-  override val munitTimeout: Duration = 10.minutes
-
   test("append adds a number"):
     assertEquals(append(0, 1), 1)
     assertEquals(append(1, 2), 12)
@@ -47,4 +45,4 @@ class SolutionSuite extends munit.FunSuite:
     assertEquals(puzzle2("[9] [*9] [/2] [1->9] [oct] [bksp]"), 35332647)
 
   test("puzzle2 processes input file"):
-    println(s"puzzle2: ${puzzle2(readInputLines().mkString(""))}")
+    println(s"puzzle2: ${puzzle2(readInputLines().head)}")
