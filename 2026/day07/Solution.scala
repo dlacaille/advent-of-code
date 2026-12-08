@@ -9,6 +9,7 @@ final val RelativeRe = s"""^$Id is $Num,$Num from $Id$$""".r
 final val BetweenRe = s"""^$Id is between $Id and $Id$$""".r
 
 case class Equation(terms: List[(String, Double)], rhsX: Double, rhsY: Double):
+  // Get the coefficient of a specific location in the equation
   def coefficient(location: String): Double =
     terms.collect { case (`location`, c) => c }.sum
 
